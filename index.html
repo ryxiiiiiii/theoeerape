@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAGEBAIT</title>
+
+<style>
+html,body{
+  height:100%;
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:black;
+  overflow:hidden;
+  user-select:none;
+}
+
+.title{
+  font-family:Impact, sans-serif;
+  font-size:clamp(40px,10vw,120px);
+  color:white;
+  text-align:center;
+  cursor:pointer;
+  text-shadow:0 0 15px red;
+  padding:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="title" onclick="startSound()">
+  Klick Theo du Pic
+</div>
+
+<audio id="sound" loop>
+  <source src="https://files.catbox.moe/qhxjiu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function startSound(){
+  const audio = document.getElementById("sound");
+  audio.volume = 1.0;
+  audio.play();
+}
+</script>
+
+</body>
+</html>
